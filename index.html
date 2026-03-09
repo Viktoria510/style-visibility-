@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>style visibility :)</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+
+<aside>
+    <button onclick="showDiv(1)">Pokaż div 1</button><br><br>
+    <button onclick="showDiv(2)">Pokaż div 2</button><br><br>
+    <button onclick="showDiv(3)">Pokaż div 3</button>
+</aside>
+
+<main>
+    <div id="div1" class="box"></div>
+    <div id="div2" class="box"></div>
+    <div id="div3" class="box"></div>
+</main>
+
+<script>
+function showDiv(n){
+    document.getElementById("div"+n).style.visibility = "visible";
+}
+</script>
+
+</body>
+</html>
